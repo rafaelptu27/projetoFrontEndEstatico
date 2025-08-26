@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <title>Sistema de Controle de Tarefas</title>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Sistema de Controle de Tarefas</h1>
+        
+        <div class="mb-4">
+            <h2>Criar Usuário</h2>
+            <form>
+                <input type="text" placeholder="Nome" class="form-control" required>
+                <input type="email" placeholder="E-mail" class="form-control" required>
+                <input type="password" placeholder="Senha" class="form-control" required>
+                <input type="file" class="form-control" required>
+                <button type="submit" class="btn btn-primary mt-2">Criar Usuário</button>
+            </form>
+        </div>
+        
+        <div class="mb-4">
+            <h2>Listas de Tarefas</h2>
+            <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action">Lista 1</a>
+                <a href="#" class="list-group-item list-group-item-action">Lista 2</a>
+                <a href="#" class="list-group-item list-group-item-action">Lista 3</a>
+            </div>
+            <button class="btn btn-success mt-2">Criar Nova Lista</button>
+        </div>
+
+        <div class="mb-4">
+            <h2>Tarefas da Lista</h2>
+            <ul class="list-group">
+                <li class="list-group-item">Tarefa 1 <span class="badge badge-success">Concluída</span></li>
+                <li class="list-group-item">Tarefa 2 <span class="badge badge-danger">Pendente</span></li>
+                <li class="list-group-item">Tarefa 3 <span class="badge badge-danger">Pendente</span></li>
+            </ul>
+            <button class="btn btn-primary mt-2">Adicionar Tarefa</button>
+        </div>
+    </div>
+</body>
+</html>
